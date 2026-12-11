@@ -353,6 +353,35 @@ td.mn{font-variant-numeric:tabular-nums}
 .qa .a ul{margin:4px 0;padding-left:20px}
 .hero.sm2{padding:22px 26px}
 .src{font-size:12.5px;color:var(--muted)}
+body:not(.paged) #runChap{display:none}
+.run-head .eyebrow{font-size:12.5px;color:var(--muted);font-weight:700;margin:0}
+.run-head h2{margin:4px 0 10px;font-size:24px}
+.run-prog{display:flex;align-items:center;gap:12px}
+.run-prog .bar{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.run-prog .bar i{display:block;height:100%;width:0;background:var(--brand);transition:width .3s}
+.run-prog .cnt{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.run-toc{border:1px solid var(--line);border-radius:12px;padding:0 14px;margin:12px 0 20px;background:var(--panel)}
+.run-toc>summary{cursor:pointer;padding:10px 0;font-weight:700;font-size:14px}
+.run-toc[open]>summary{border-bottom:1px solid var(--line);margin-bottom:6px}
+.run-toc h4{font-size:12px;color:var(--muted);margin:12px 0 4px}
+.run-row{display:flex;gap:10px;align-items:center;width:100%;border:0;background:transparent;text-align:left;padding:6px 8px;border-radius:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.run-row:hover,.run-row.cur{background:var(--brand-soft)}.run-row.cur{font-weight:700}
+.run-row .st{width:1.2em;text-align:center;color:var(--muted)}.run-row.done .st{color:var(--atc)}
+.run-row .t{flex:1}.run-row .n{font-size:12px;color:var(--muted);white-space:nowrap}
+.run-foot{display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--muted);padding:10px 0 14px;border-top:1px solid var(--line);margin:8px 0 0}
+.run-foot button,.run-end button,.run-cta button{font:inherit;font-size:14px;padding:6px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.practice-run{counter-reset:pn}
+.run-qhead{margin:28px 0 4px;padding-top:16px;border-top:2px dashed var(--line)}.run-qhead h3{margin:0}
+.run-none{color:var(--muted);font-size:14px;margin:22px 0 0;padding-top:14px;border-top:2px dashed var(--line)}
+.run-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;bottom:0;z-index:6;background:var(--panel);border-top:1px solid var(--line);padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));margin-top:20px}
+.run-nav button{font:inherit;font-size:14px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.run-nav button.pri{background:var(--brand);color:#fff;border-color:var(--brand)}.run-nav button:disabled{opacity:.4;cursor:default}
+.run-nav .pos{font-size:13px;color:var(--muted)}
+.run-end{text-align:center;padding:26px 10px}.run-end .acts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.run-cta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px}.run-cta button{background:#fff;color:#3a4fd7;border:0;font-weight:700;padding:8px 18px}
+.run-cta span{font-size:13.5px;opacity:.9}
+nav.side a.runlink{font-weight:700}nav.side a.runlink:not(.on){color:var(--brand)}
+body.paged:has(#run.active) .fab{display:none}
 details.memo{margin:8px 0 14px;border-left:3px solid var(--line);padding:2px 0 2px 12px;border-radius:0}
 details.memo>summary{cursor:pointer;font-size:13px;color:var(--muted);list-style:none}
 details.memo>summary::-webkit-details-marker{display:none}
@@ -410,6 +439,7 @@ details.ex>summary .kind{display:inline-block;font-size:11.5px;font-weight:700;c
     <button id="btnOpen">예시 모두 펼치기</button>
     <button id="btnFc">🃏 카드로 보기</button>
   </div>
+  <a class="runlink" href="#run">▶ 정주행 (전 범위 순서대로)</a>
   <div class="ch">Chapter 10–11 · 외부성 · 공공재와 공유자원</div>
   <a href="#s10">10. 외부성</a>
   <a class="sm" href="#s10-1">외부성의 정의와 종류</a>
@@ -483,7 +513,21 @@ details.ex>summary .kind{display:inline-block;font-size:11.5px;font-weight:700;c
   <div class="pillrow">
     <span class="pill">10 Externalities</span><span class="pill">11 Public Goods &amp; Common Resources</span><span class="pill">13 Tax System</span><span class="pill">14 Costs of Production</span><span class="pill">15 Competitive Firms</span><span class="pill">16 Monopoly</span><span class="pill">17 Monopolistic Competition</span>
   </div>
+  <div class="run-cta"><button type="button" id="heroRun">▶ 정주행 시작</button><span>Ch.10–17 개념을 한 절씩 순서대로, 절마다 확인 문제</span></div>
 </div>
+
+<section class="chap" id="runChap"><h2 class="chap-h"><span class="no">▶</span>정주행 <span class="mini">(전 범위 개념을 순서대로)</span></h2>
+<section class="sec" id="run">
+<div class="run-head"><p class="eyebrow" id="runEyebrow">정주행</p><h2 id="runTitle">정주행</h2>
+<div class="run-prog"><div class="bar"><i id="runBar"></i></div><span class="cnt" id="runCount"></span></div></div>
+<details class="run-toc" id="runToc"><summary>전체 순서 보기</summary><div id="runTocList"></div><p class="run-foot"><button type="button" id="runRestart">처음 단계로</button><span>Ch.10부터 17까지 개념 한 절씩 → 그 절의 확인 문제. 문제 기록은 연습문제 탭과 같이 저장돼요. ← → 키로도 넘길 수 있어요.</span></p></details>
+<div id="runArt"></div>
+<div id="runQ" hidden><div class="run-qhead"><h3>이 개념 확인 문제 <span class="mini" id="runQn"></span></h3></div><div class="practice-run" id="runQBody"></div></div>
+<p class="run-none" id="runNone" hidden>이 절에는 연결된 연습문제가 없어요. 읽고 다음 단계로 넘어가세요.</p>
+<div id="runEnd" hidden></div>
+<div class="run-nav"><button type="button" id="runPrev">← 이전 단계</button><span class="pos" id="runPos"></span><button type="button" class="pri" id="runNext">다음 단계 →</button></div>
+</section>
+</section>
 
 <section class="chap"><h2 class="chap-h"><span class="no">10–11</span>외부성 · 공공재와 공유자원 <span class="mini">(Ch.10 – 11)</span></h2>
 <section class="sec" id="s10">
@@ -2556,8 +2600,8 @@ $$('.qa>button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('open
 /* ---------- paged (book) mode ---------- */
 (function(){
   const pages=$$('main section.sec');
-  const short={s10:"Ch.10",s11:"Ch.11",pr1011:"Ch10–11 연습",s13:"Ch.13",pr13:"Ch13 연습",s14:"Ch.14",s15:"Ch.15",pr1415:"Ch14–15 연습",s16:"Ch.16",s17:"Ch.17",pr1617:"Ch16–17 연습",concept:"📋 개념요약",compare:"⚖️ 시장구조 비교",cheat:"📌 치트시트",quiz:"❓ 퀴즈",check:"✅ 체크리스트"};
-  const full={s10:"10장 외부성 (Externalities)",s11:"11장 공공재와 공유자원",pr1011:"Ch.10–11 연습문제",s13:"13장 조세 제도의 설계",pr13:"Ch.13 연습문제",s14:"14장 생산 비용",s15:"15장 경쟁시장의 기업",pr1415:"Ch.14–15 연습문제",s16:"16장 독점",s17:"17장 독점적 경쟁",pr1617:"Ch.16–17 연습문제",concept:"개념 요약",compare:"시장구조 한눈에 비교",cheat:"공식 치트시트",quiz:"셀프 퀴즈",check:"시험 직전 체크리스트"};
+  const short={run:"▶ 정주행",s10:"Ch.10",s11:"Ch.11",pr1011:"Ch10–11 연습",s13:"Ch.13",pr13:"Ch13 연습",s14:"Ch.14",s15:"Ch.15",pr1415:"Ch14–15 연습",s16:"Ch.16",s17:"Ch.17",pr1617:"Ch16–17 연습",concept:"📋 개념요약",compare:"⚖️ 시장구조 비교",cheat:"📌 치트시트",quiz:"❓ 퀴즈",check:"✅ 체크리스트"};
+  const full={run:"정주행 (전 범위 순서대로)",s10:"10장 외부성 (Externalities)",s11:"11장 공공재와 공유자원",pr1011:"Ch.10–11 연습문제",s13:"13장 조세 제도의 설계",pr13:"Ch.13 연습문제",s14:"14장 생산 비용",s15:"15장 경쟁시장의 기업",pr1415:"Ch.14–15 연습문제",s16:"16장 독점",s17:"17장 독점적 경쟁",pr1617:"Ch.16–17 연습문제",concept:"개념 요약",compare:"시장구조 한눈에 비교",cheat:"공식 치트시트",quiz:"셀프 퀴즈",check:"시험 직전 체크리스트"};
   let cur=0;
   const tl=$('#tabList');
   pages.forEach((p,i)=>{const b=document.createElement('button');b.textContent=short[p.id]||p.id;b.dataset.i=i;b.onclick=()=>show(i,true);tl.appendChild(b)});
@@ -2634,12 +2678,13 @@ $$('.qa>button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('open
   let st={};try{st=JSON.parse(store('pracmi')||'{}')}catch(e){}
   const save=()=>store('pracmi',JSON.stringify(st));
   function refresh(sec){
-    const ps=$$('.prob',sec);
+    const ps=sec._ps||$$('.prob',sec);
     ps.forEach(p=>{p.classList.toggle('right',st[p.dataset.id]==='ok');p.classList.toggle('wrong',st[p.dataset.id]==='no')});
     const ok=ps.filter(p=>st[p.dataset.id]==='ok').length,no=ps.filter(p=>st[p.dataset.id]==='no').length;
     $('.sc',sec).textContent=ok+' / '+ps.length+' 정답'+(no?' · 복습 '+no:'');
   }
   $$('.practice').forEach(sec=>{
+    sec._ps=$$('.prob',sec);
     $$('.prob',sec).forEach(p=>{
       $('.showans',p).onclick=()=>p.classList.toggle('show');
       $$('.oxb',p).forEach(b=>b.onclick=()=>{
@@ -3390,6 +3435,103 @@ function mcPanel(a,title,opt={}){
   g.RL([{x:16,y:ATC17(16),t:'ATC',c:GREEN},{x:12,y:MC17(12),t:'MC',c:RED},{x:14,y:0,t:'MR',c:PURP}]);g.end();
 })();
 
+
+/* ---------- 정주행: 개념 한 절 → 그 절의 연습문제 → 다음 절 ---------- */
+(function(){
+  const runSec=$('#run');if(!runSec)return;
+  const CH=[['s10','10장 외부성'],['s11','11장 공공재와 공유자원'],['s13','13장 조세 제도의 설계'],['s14','14장 생산 비용'],['s15','15장 경쟁시장의 기업'],['s16','16장 독점'],['s17','17장 독점적 경쟁']];
+  const MAP={"s10-1":["e10-5","e10-o5"],"s10-3":["e10-1","e10-2","e10-o1","e10-o6"],"s10-4":["e10-3","e10-6","e10-o2","e10-o3"],"s10-5":["e10-4","e10-o4"],"s11-2":["e11-1","e11-6","e11-o1","e11-o9"],"s11-3":["e11-2","e11-5","e11-7","e11-8","e11-9","e11-10","e11-o3","e11-o5","e11-o6","e11-o7","e11-o8","e11-o10"],"s11-4":["e11-3","e11-4","e11-o2","e11-o4"],"s13-2":["t13-1","t13-2","t13-3","t13-7","t13-16","t13-o3","t13-o6"],"s13-3":["t13-10"],"s13-4":["t13-4","t13-5","t13-11","t13-14","t13-o1","t13-o2","t13-o7","t13-o8","t13-o-sub"],"s13-5":["t13-6","t13-12","t13-13","t13-15","t13-8","t13-9","t13-o4","t13-o5","t13-o9","t13-o10","t13-o11"],"s14-1":["c14-1","c14-6","c14-12","c14-o4"],"s14-2":["c14-2","c14-9","c14-o3","c14-o13"],"s14-3":["c14-3","c14-4","c14-5","c14-8","c14-10","c14-o1","c14-o2","c14-o5","c14-o7","c14-o8","c14-o9","c14-o10","c14-o11"],"s14-4":["c14-13","c14-14","c14-16","c14-o16","c14-o17","c14-o18","c14-o19"],"s14-5":["c14-7","c14-11","c14-15","c14-o6","c14-o12","c14-o14","c14-o15","c14-o20","c14-o21"],"s15-1":["c15-o11"],"s15-2":["c15-o3","c15-o13"],"s15-3":["c15-1","c15-o7","c15-o12"],"s15-4":["c15-2","c15-3","c15-6","c15-9","c15-10","c15-11","c15-o1","c15-o8","c15-o9","c15-o10"],"s15-5":["c15-4","c15-o2","c15-o4","c15-o5"],"s15-6":["c15-5","c15-7","c15-8","c15-o6"],"s16-1":["m16-o5"],"s16-2":["m16-1","m16-3","m16-4","m16-7","m16-o1","m16-o4","m16-o8"],"s16-3":["m16-o2"],"s16-4":["m16-2","m16-6","m16-o3"],"s16-5":["m16-5","m16-o6","m16-o7"],"s17-1":["m17-3","m17-5"],"s17-2":["m17-o4","m17-o6"],"s17-3":["m17-1","m17-4","m17-o1"],"s17-4":["m17-2","m17-o2","m17-o3"],"s17-5":["m17-6"],"s17-6":["m17-o5"]};
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  let rs={i:0,key:'',seen:{}};try{rs=Object.assign(rs,JSON.parse(store('runmi')||'{}'))}catch(e){}
+  const save=()=>store('runmi',JSON.stringify(rs));
+  const probById=new Map($$('.practice .prob').map(p=>[p.dataset.id,p]));
+  const STEPS=[];
+  CH.forEach(([sid,name])=>{
+    const sec=$('#'+sid);if(!sec)return;
+    let cur=null;const intro=[];
+    [...sec.children].forEach(k=>{
+      if(k.tagName==='H3'){
+        const first=!STEPS.some(s=>s.sid===sid);
+        cur={sid,name,id:k.id,title:k.textContent.replace(/^■\s*/,'').replace(/📝.*$/,'').trim(),nodes:first?intro.concat([k]):[k]};
+        cur.qs=(MAP[k.id]||[]).map(x=>probById.get(x)).filter(Boolean);
+        STEPS.push(cur);
+      }else if(cur)cur.nodes.push(k);else intro.push(k);
+    });
+  });
+  const at=rs.key?STEPS.findIndex(s=>s.id===rs.key):-1;if(at>=0)rs.i=at;
+  const pst=()=>{try{return JSON.parse(store('pracmi')||'{}')}catch(e){return {}}};
+  const isPaged=()=>document.body.classList.contains('paged');
+  const onRun=()=>isPaged()&&runSec.classList.contains('active');
+  let shown=null;
+  function release(){
+    if(!shown)return;
+    const s=shown;shown=null;
+    s.nodes.forEach(n=>s.ph.parentNode.insertBefore(n,s.ph));
+    (s.qph||[]).forEach((c,k)=>c.parentNode.insertBefore(s.qs[k],c));
+  }
+  function stats(){
+    const st=pst(),all=STEPS.flatMap(s=>s.qs),ans=all.filter(p=>st[p.dataset.id]);
+    return {st,all:all.length,ans:ans.length,ok:ans.filter(p=>st[p.dataset.id]==='ok').length,no:ans.filter(p=>st[p.dataset.id]==='no').length};
+  }
+  function meta(){
+    const S=stats(),N=STEPS.length,atEnd=rs.i>=N,cur=Math.min(rs.i+1,N);
+    $('#runBar').style.width=(N?(atEnd?N:cur)/N*100:0)+'%';
+    $('#runCount').textContent=(atEnd?`${N}단계 모두 봄`:`${cur} / ${N}단계`)+` · 확인 문제 ${S.ans}/${S.all}`;
+    let h='',last='';
+    STEPS.forEach((s,k)=>{
+      if(s.sid!==last){h+=`<h4>${esc(s.name)}</h4>`;last=s.sid}
+      const d=s.qs.filter(p=>S.st[p.dataset.id]).length,done=!!rs.seen[s.id]&&d===s.qs.length,c=k===rs.i;
+      h+=`<button type="button" class="run-row${done?' done':''}${c?' cur':''}" data-k="${k}"><span class="st">${done?'✓':c?'▸':rs.seen[s.id]?'·':''}</span><span class="t">${esc(s.title)}</span><span class="n">${s.qs.length?d+'/'+s.qs.length:''}</span></button>`;
+    });
+    $('#runTocList').innerHTML=h;
+    const hb=$('#heroRun');if(hb)hb.textContent=Object.keys(rs.seen).length?(atEnd?'▶ 정주행 다시 보기':`▶ 정주행 이어서 · ${cur}/${N}단계`):'▶ 정주행 시작';
+  }
+  function render(){
+    release();
+    const N=STEPS.length,i=Math.max(0,Math.min(rs.i|0,N));rs.i=i;
+    const end=i===N;
+    $('#runEnd').hidden=!end;$('#runQ').hidden=true;$('#runNone').hidden=true;
+    $('#runPrev').disabled=i===0;$('#runNext').hidden=end;
+    $('#runPos').textContent=end?'완료':`${i+1} / ${N}`;
+    if(end){
+      const S=stats();
+      $('#runEyebrow').textContent='정주행';$('#runTitle').textContent='정주행 끝!';
+      $('#runEnd').innerHTML=`<div class="run-end"><p>Ch.10–17 개념 ${N}단계를 다 봤어요.<br>확인 문제 ${S.ans}/${S.all}개 기록 · 맞음 ${S.ok} · 복습 ${S.no}</p><div class="acts"><button type="button" data-go="quiz">❓ 셀프 퀴즈로</button><button type="button" data-go="check">✅ 체크리스트로</button><button type="button" data-again="1">처음부터 다시</button></div></div>`;
+      save();meta();return;
+    }
+    const s=STEPS[i];rs.seen[s.id]=1;rs.key=s.id;save();
+    $('#runEyebrow').textContent='정주행 · '+s.name;$('#runTitle').textContent=s.title;
+    if(!s.ph){s.ph=document.createComment('run '+s.id);s.nodes[0].before(s.ph)}
+    const art=$('#runArt');s.nodes.forEach(n=>art.appendChild(n));
+    if(s.qs.length){
+      if(!s.qph)s.qph=s.qs.map(p=>{const c=document.createComment('runq');p.before(c);return c});
+      const body=$('#runQBody');s.qs.forEach(p=>body.appendChild(p));
+      $('#runQn').textContent=`(${s.qs.length}문제)`;$('#runQ').hidden=false;
+    }else $('#runNone').hidden=false;
+    shown=s;meta();
+  }
+  function go(i){rs.i=i;save();render();$('#runToc').open=false;window.scrollTo(0,0)}
+  function openRun(){
+    if(!isPaged())$('#tMode').click();
+    if(location.hash==='#run')window.dispatchEvent(new Event('hashchange'));else location.hash='#run';
+  }
+  $('#runPrev').onclick=()=>go(rs.i-1);$('#runNext').onclick=()=>go(rs.i+1);
+  $('#runRestart').onclick=()=>go(0);
+  $('#runTocList').addEventListener('click',e=>{const b=e.target.closest('.run-row');if(b)go(+b.dataset.k)});
+  $('#runEnd').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.again)go(0);else if(b.dataset.go)location.hash='#'+b.dataset.go});
+  $('#runQBody').addEventListener('click',()=>setTimeout(meta,0));
+  const hb=$('#heroRun');if(hb)hb.onclick=openRun;
+  const rl=$('#nav a.runlink');if(rl)rl.addEventListener('click',e=>{if(!isPaged()){e.preventDefault();e.stopImmediatePropagation();openRun()}},true);
+  addEventListener('keydown',e=>{
+    if(!onRun()||$('#fc').classList.contains('on')||e.altKey||e.ctrlKey||e.metaKey||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
+    if(e.key==='ArrowRight'&&rs.i<STEPS.length){e.preventDefault();e.stopImmediatePropagation();go(rs.i+1)}
+    else if(e.key==='ArrowLeft'&&rs.i>0){e.preventDefault();e.stopImmediatePropagation();go(rs.i-1)}
+  },true);
+  const sync=()=>{if(onRun())render();else release()};
+  addEventListener('pageshown',sync);
+  new MutationObserver(sync).observe(document.body,{attributes:true,attributeFilter:['class']});
+  meta();sync();
+})();
 </script>
 </body>
 </html>
