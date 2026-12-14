@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AP 미시경제 · Ch.10–17 기말 시험 직전 정리</title>
-<meta name="description" content="AP 미시경제 기말고사 범위(맨큐 기반 Ch.10~17: 외부성, 공공재, 조세, 비용, 경쟁시장, 독점, 독점적 경쟁) 개념 정리·인터랙티브 그래프·연습문제·퀴즈·플래시카드">
+<title>AP 미시경제 · Ch.10–18 기말 시험 직전 정리</title>
+<meta name="description" content="AP 미시경제 기말고사 범위(맨큐 기반 Ch.10~18: 외부성, 공공재, 조세, 비용, 경쟁시장, 독점, 독점적 경쟁, 과점) 개념 정리·인터랙티브 그래프·연습문제·퀴즈·플래시카드">
 <style>
 :root{
   --bg:#f6f7fb; --panel:#ffffff; --ink:#1c2030; --muted:#5d6580; --line:#e2e5ef;
@@ -353,6 +353,10 @@ td.mn{font-variant-numeric:tabular-nums}
 .qa .a ul{margin:4px 0;padding-left:20px}
 .hero.sm2{padding:22px 26px}
 .src{font-size:12.5px;color:var(--muted)}
+.tscroll{overflow-x:auto}table.ol td,table.ol th{padding:6px 8px;text-align:center;white-space:nowrap}table.ol td.hl{background:var(--brand-soft);font-weight:700}
+table.ng{border-collapse:separate;border-spacing:6px;margin:10px auto;max-width:460px;width:100%;table-layout:fixed}
+table.ng th{background:transparent;border:0;font-size:13.5px;padding:4px;text-align:center}table.ng td{border:1.5px solid var(--line);border-radius:10px;background:var(--panel);text-align:center;padding:14px 4px;font-size:17px;font-weight:700}
+table.ng td.ne{border-color:var(--atc);box-shadow:0 0 0 2px var(--atc)}table.ng th:first-child{width:24%}@media(max-width:560px){table.ng{border-spacing:4px}table.ng td{font-size:13.5px;padding:14px 2px;white-space:nowrap}table.ng th{font-size:12.5px;padding:2px}}table.ng .a{color:var(--dem)}table.ng .b{color:var(--sup)}table.ng u{text-decoration-thickness:3px;text-underline-offset:4px}
 body:not(.paged) #runChap{display:none}
 .run-head .eyebrow{font-size:12.5px;color:var(--muted);font-weight:700;margin:0}
 .run-head h2{margin:4px 0 10px;font-size:24px}
@@ -432,7 +436,7 @@ details.ex>summary .kind{display:inline-block;font-size:11.5px;font-weight:700;c
 
 <!-- ===================== SIDEBAR ===================== -->
 <nav class="side" id="nav">
-  <h1>AP 미시경제<br>Ch.10 – 17 기말 정리</h1>
+  <h1>AP 미시경제<br>Ch.10 – 18 기말 정리</h1>
   <div class="sub">맨큐 <i>Principles of Economics</i> 기반 강의 슬라이드</div>
   <div class="tools">
     <button id="btnTheme">🌓 다크모드</button>
@@ -484,7 +488,7 @@ details.ex>summary .kind{display:inline-block;font-size:11.5px;font-weight:700;c
   <a class="sm" href="#s15-5">경쟁시장의 시장 공급곡선</a>
   <a class="sm" href="#s15-6">수요 변화의 영향과 조정 (단기 → 장기)</a>
   <a href="#pr1415">🧪 Ch14–15 연습문제</a>
-  <div class="ch">Chapter 16–17 · 독점 · 독점적 경쟁</div>
+  <div class="ch">Chapter 16–18 · 독점 · 독점적 경쟁 · 과점</div>
   <a href="#s16">16. 독점</a>
   <a class="sm" href="#s16-1">독점은 어떻게 생기나: 진입장벽</a>
   <a class="sm" href="#s16-2">독점기업의 생산과 가격 결정</a>
@@ -500,7 +504,12 @@ details.ex>summary .kind{display:inline-block;font-size:11.5px;font-weight:700;c
   <a class="sm" href="#s17-5">독점적 경쟁과 후생</a>
   <a class="sm" href="#s17-6">광고 (Advertising)</a>
   <a class="sm" href="#s17-7">요약 비교: 독점 · 독점적 경쟁 · 경쟁</a>
-  <a href="#pr1617">🧪 Ch16–17 연습문제</a>
+  <a href="#s18">18. 과점</a>
+  <a class="sm" href="#s18-1">과점과 카르텔</a>
+  <a class="sm" href="#s18-2">약속을 깰 유인</a>
+  <a class="sm" href="#s18-3">보수표와 내쉬균형</a>
+  <a class="sm" href="#s18-4">협력이 이어지는 경우와 반독점법</a>
+  <a href="#pr1617">🧪 Ch16–18 연습문제</a>
   <div class="ch">Final · 총정리</div>
   <a href="#concept">📋 개념 요약 (한 장)</a>
   <a href="#compare">⚖️ 시장구조 비교</a>
@@ -516,19 +525,19 @@ details.ex>summary .kind{display:inline-block;font-size:11.5px;font-weight:700;c
 <main>
 <div class="tabs" id="tabs"><button class="arr" id="tPrev" aria-label="이전 페이지">‹</button><div class="tl" id="tabList"></div><button class="arr" id="tNext" aria-label="다음 페이지">›</button><span class="sep"></span><button id="tMode" title="페이지 넘기기 / 전체 스크롤 전환">📖 전체 보기</button></div>
 <div class="hero">
-  <h1>AP 미시경제 · Ch.10 – 17 시험 직전 학습 노트</h1>
-  <p>강의 슬라이드 7개(Ch.10, 11, 13, 14, 15, 16, 17)를 전부 보고 정리했습니다. 개념은 색 박스, 예제는 클릭해서 풀이 확인, 그래프는 <b>직접 조작</b>해 볼 수 있어요. 슬라이드에 빈칸으로 남아 있던 표·퀵체크도 <b>모두 풀어서</b> 넣었습니다.</p>
+  <h1>AP 미시경제 · Ch.10 – 18 시험 직전 학습 노트</h1>
+  <p>강의 슬라이드 8개(Ch.10, 11, 13, 14, 15, 16, 17, 18)를 전부 보고 정리했습니다. 개념은 색 박스, 예제는 클릭해서 풀이 확인, 그래프는 <b>직접 조작</b>해 볼 수 있어요. 슬라이드에 빈칸으로 남아 있던 표·퀵체크도 <b>모두 풀어서</b> 넣었습니다.</p>
   <div class="pillrow">
-    <span class="pill">10 Externalities</span><span class="pill">11 Public Goods &amp; Common Resources</span><span class="pill">13 Tax System</span><span class="pill">14 Costs of Production</span><span class="pill">15 Competitive Firms</span><span class="pill">16 Monopoly</span><span class="pill">17 Monopolistic Competition</span>
+    <span class="pill">10 Externalities</span><span class="pill">11 Public Goods &amp; Common Resources</span><span class="pill">13 Tax System</span><span class="pill">14 Costs of Production</span><span class="pill">15 Competitive Firms</span><span class="pill">16 Monopoly</span><span class="pill">17 Monopolistic Competition</span><span class="pill">18 Oligopoly</span>
   </div>
-  <div class="run-cta"><button type="button" id="heroRun">▶ 정주행 시작</button><span>기초 다지기부터 Ch.17까지 한 절씩 순서대로, 절마다 확인 문제</span></div>
+  <div class="run-cta"><button type="button" id="heroRun">▶ 정주행 시작</button><span>기초 다지기부터 Ch.18까지 한 절씩 순서대로, 절마다 확인 문제</span></div>
 </div>
 
 <section class="chap" id="runChap"><h2 class="chap-h"><span class="no">▶</span>정주행 <span class="mini">(전 범위 개념을 순서대로)</span></h2>
 <section class="sec" id="run">
 <div class="run-head"><p class="eyebrow" id="runEyebrow">정주행</p><h2 id="runTitle">정주행</h2>
 <div class="run-prog"><div class="bar"><i id="runBar"></i></div><span class="cnt" id="runCount"></span></div></div>
-<details class="run-toc" id="runToc"><summary>전체 순서 보기</summary><div id="runTocList"></div><p class="run-foot"><button type="button" id="runRestart">처음 단계로</button><span>기초 다지기(0장)부터 Ch.17까지 개념 한 절씩 → 그 절의 확인 문제. 문제 기록은 연습문제 탭과 같이 저장돼요. ← → 키로도 넘길 수 있어요.</span></p></details>
+<details class="run-toc" id="runToc"><summary>전체 순서 보기</summary><div id="runTocList"></div><p class="run-foot"><button type="button" id="runRestart">처음 단계로</button><span>기초 다지기(0장)부터 Ch.18까지 개념 한 절씩 → 그 절의 확인 문제. 문제 기록은 연습문제 탭과 같이 저장돼요. ← → 키로도 넘길 수 있어요.</span></p></details>
 <div id="runArt"></div>
 <div id="runQ" hidden><div class="run-qhead"><h3>이 개념 확인 문제 <span class="mini" id="runQn"></span></h3></div><div class="practice-run" id="runQBody"></div></div>
 <p class="run-none" id="runNone" hidden>이 절에는 연결된 연습문제가 없어요. 읽고 다음 단계로 넘어가세요.</p>
@@ -2007,7 +2016,7 @@ TikTok·X(트위터)·Instagram 같은 소셜미디어도 공유자원처럼 볼
 <div class="ans"><div class="res"></div><b>정답: X (거짓)</b><br>완전경쟁 기업만의 특징이다. 독점기업은 더 팔려면 가격을 낮춰야 해서 MR &lt; P (Ch.16).</div></div>
 </section>
 </section>
-<section class="chap"><h2 class="chap-h"><span class="no">16–17</span>독점 · 독점적 경쟁 <span class="mini">(Ch.16 – 17)</span></h2>
+<section class="chap"><h2 class="chap-h"><span class="no">16–18</span>독점 · 독점적 경쟁 · 과점 <span class="mini">(Ch.16 – 18)</span></h2>
 <section class="sec" id="s16">
 <h2><span class="n">Ch.16</span> Monopoly · 독점 <span class="pg">슬라이드 43장 전부 반영</span></h2>
 <p class="mini">핵심 개념: 독점 · 진입장벽 · 한계수입 &lt; 가격 · 독점의 자중손실 · 가격차별 · 반독점법·규제·공기업.<br>핵심 아이디어: 독점기업은 <b>가격결정자(price maker)</b>다. 더 팔려면 가격을 내려야 하므로 MR &lt; P가 되고, MR = MC 로 정한 산출량은 사회적 최적보다 적다 → P &gt; MC, 자중손실.</p>
@@ -2270,8 +2279,87 @@ TikTok·X(트위터)·Instagram 같은 소셜미디어도 공유자원처럼 볼
 </div>
 </section>
 
+<section class="sec" id="s18">
+<h2><span class="n">Ch.18</span> Oligopoly · 과점 <span class="pg">맨큐 10판 슬라이드와 필기 노트 기준 (수업 녹음 없음)</span></h2>
+<p class="mini">핵심 아이디어: 기업이 몇 개뿐이라 내 생산량이 상대의 이윤을 바꾼다. 그래서 “상대가 이렇게 하면 나는?”을 따진다(게임이론).</p>
+<div class="key"><b>이 장에서 꼭 알 것</b><ol>
+<li>카르텔은 독점처럼 행동한다: 합계 이윤이 가장 큰 Q를 골라 나눈다</li>
+<li>상대가 약속을 지키면 나는 더 만들 때 이득이다 → 카르텔은 깨지기 쉽다</li>
+<li>내쉬균형 = 상대의 선택을 그대로 두면 아무도 바꿀 이유가 없는 칸</li>
+<li>총생산: 독점 &lt; 과점 &lt; 완전경쟁. 가격은 반대 순서</li>
+</ol></div>
+
+<h3 id="s18-1"><span class="sq">■</span>과점과 카르텔</h3>
+<div class="box def"><b class="lab">과점 (Oligopoly)</b> 소수의 기업이 비슷하거나 똑같은 제품을 파는 시장. 기업이 둘이면 <b>복점(duopoly)</b>.</div>
+<div class="box def"><b class="lab">담합과 카르텔 (Collusion · Cartel)</b> 담합 = 생산량이나 가격을 서로 정하는 합의. 카르텔 = 그렇게 <b>한 몸처럼 움직이는 기업들</b>.</div>
+<p>예: Jack과 Jill만 물을 판다. 수요 P = 120 − Q, MC = 0. 카르텔이면 독점처럼 Q = 60, P = $60을 골라 이윤 $3,600을 만들고, 30갤런씩 팔아 <b>각각 $1,800</b>을 번다.</p>
+<svg class="fig" viewBox="0 0 460 270" role="img" aria-label="독점, 과점, 완전경쟁의 위치"><line x1="62.0" y1="236.0" x2="442.0" y2="236.0" class="axl"/><line x1="62.0" y1="236.0" x2="62.0" y2="28.0" class="axl"/><text x="442.0" y="264" text-anchor="end" class="sm mu">수량 Q</text><text x="66.0" y="20" class="sm mu">가격 P</text><line x1="62.0" y1="44.0" x2="414.6" y2="229.6" style="stroke:#3a4fd7;stroke-width:2.6"/><line x1="62.0" y1="44.0" x2="238.3" y2="229.6" style="stroke:#8a4fd7;stroke-width:2;stroke-dasharray:7 5"/><line x1="62.0" y1="204.0" x2="426.8" y2="204.0" style="stroke:#d7503a;stroke-width:2.6"/><line x1="214.0" y1="236.0" x2="214.0" y2="124.0" style="stroke:#8a90a8;stroke-width:1.1;stroke-dasharray:4 4"/><circle cx="214.0" cy="124.0" r="4.2" style="fill:var(--soc);stroke:var(--panel);stroke-width:1.5"/><text x="223.0" y="118.0" text-anchor="start" class="sm halo" style="font-weight:700;">독점 (카르텔)</text><line x1="264.8" y1="236.0" x2="264.8" y2="150.7" style="stroke:#8a90a8;stroke-width:1.1;stroke-dasharray:4 4"/><circle cx="264.8" cy="150.7" r="4.2" style="fill:var(--soc);stroke:var(--panel);stroke-width:1.5"/><text x="273.8" y="144.7" text-anchor="start" class="sm halo" style="font-weight:700;">과점</text><line x1="366.0" y1="236.0" x2="366.0" y2="204.0" style="stroke:#8a90a8;stroke-width:1.1;stroke-dasharray:4 4"/><circle cx="366.0" cy="204.0" r="4.2" style="fill:var(--soc);stroke:var(--panel);stroke-width:1.5"/><text x="370.0" y="192.0" text-anchor="start" class="sm halo" style="font-weight:700;">완전경쟁</text><text x="57.0" y="128.0" text-anchor="end" class="sm halo" style="fill:#8a90a8;">독점 가격</text><text x="57.0" y="154.7" text-anchor="end" class="sm halo" style="fill:#8a90a8;">과점 가격</text><line x1="62.0" y1="124.0" x2="214.0" y2="124.0" style="stroke:#8a90a8;stroke-width:1.1;stroke-dasharray:4 4"/><line x1="62.0" y1="150.7" x2="264.8" y2="150.7" style="stroke:#8a90a8;stroke-width:1.1;stroke-dasharray:4 4"/><text x="57.0" y="208.0" text-anchor="end" class="sm halo" style="fill:#d7503a;font-weight:700;">MC</text><text x="138.9" y="73.2" text-anchor="start" class="sm halo" style="fill:#3a4fd7;font-weight:700;">수요 D</text><text x="224.2" y="223.2" text-anchor="end" class="sm halo" style="fill:#8a4fd7;font-weight:700;">MR</text></svg>
+<figcaption>합의가 없으면 과점은 독점과 완전경쟁 사이에 놓인다. 기업 수가 늘수록 완전경쟁 쪽(P = MC)으로 다가간다.</figcaption>
+
+<h3 id="s18-2"><span class="sq">■</span>약속을 깰 유인</h3>
+<ul>
+<li>Jill이 30을 지킬 때 Jack이 40을 만들면 P = $50. Jack은 1,800 → <b>2,000</b>, Jill은 1,800 → 1,500.</li>
+<li>Jill도 같은 생각을 하니 둘 다 40을 만든다. P = $40, 각각 $1,600. 여기서 혼자 50으로 늘리면 $1,500이라 더는 안 바꾼다 → 내쉬균형.</li>
+<li>왜 더 만들까? <b>산출효과</b>(P &gt; MC라 더 팔면 이윤↑)가 <b>가격효과</b>(가격이 내려 원래 팔던 것의 이윤↓)보다 큰 동안은 늘린다.</li>
+</ul>
+<div class="labbox">
+<div class="lt">💧 카르텔 실험실: Jack과 Jill</div>
+<p class="mini">MC = 0이라 사각형 넓이가 곧 이윤입니다. 버튼을 왼쪽부터 눌러 보세요. (슬라이드 표는 10갤런 단위라 배신 생산량을 40으로 설명합니다.)</p>
+<div class="lab-ui"><span class="steps" id="olPre"><button data-p="30,30" class="on">① 약속 30 · 30</button><button data-p="40,30">② Jack만 배신</button><button data-p="40,40">③ 둘 다 40</button><button data-p="50,40">④ Jack이 50으로?</button></span></div>
+<div class="lab-ui"><label>Jack <input type="range" id="ol1" min="10" max="60" step="5" value="30"> <b id="ol1v">30</b></label><label>Jill <input type="range" id="ol2" min="10" max="60" step="5" value="30"> <b id="ol2v">30</b></label></div>
+<svg class="fig w2" id="olSvg" role="img" aria-label="카르텔 실험실"></svg>
+<div class="lab-out"><div><b>총생산 · 가격</b><span class="v" id="olQ"></span></div><div><b>Jack 이윤</b><span class="v" id="olA"></span></div><div><b>Jill 이윤</b><span class="v" id="olB"></span></div><div><b>합계</b><span class="v" id="olT"></span></div></div>
+<div class="msg" id="olMsg"></div>
+</div>
+<h4>표를 주는 서술형 푸는 법 <span class="xb">📝 출제 이력</span></h4>
+<p>2025년 2학기 기말에 이 네 질문이 40점이었다. 아래는 직접 만든 숫자다. 두 기업, 각자 MC = 4, 고정비용 50.</p>
+<div class="tscroll"><table class="t2 num ol">
+<tr><th>총생산 Q</th><th>40</th><th>60</th><th>80</th><th>100</th><th>120</th><th>140</th><th>160</th></tr>
+<tr><td>가격 P</td><td>16</td><td>14</td><td>12</td><td>10</td><td>8</td><td>6</td><td>4</td></tr>
+<tr><td>합계 이윤</td><td>380</td><td>500</td><td class=hl>540</td><td>500</td><td>380</td><td>180</td><td>−100</td></tr>
+</table></div>
+<p class="mini">합계 이윤 = (P − MC) × Q − 2 × FC. 고정비용은 <b>기업 수만큼</b> 뺀다. 기업 하나의 이윤 = (P − MC) × 내 생산량 − FC.</p>
+<table class="cmp t2">
+<tr><th>질문</th><th>계산</th><th>답</th></tr>
+<tr><td>① 카르텔의 Q, P, 이윤</td><td>합계 이윤이 가장 큰 줄: Q = 80, P = 12, 합계 540</td><td>각자 40개, <b>270</b></td></tr>
+<tr><td>② 약속을 깰 유인?</td><td>상대 40 고정, 나 60 → Q = 100, P = 10 → 6 × 60 − 50 = 310</td><td><b>Yes, 더 생산</b> (310 &gt; 270)</td></tr>
+<tr><td>③ 효율적인 Q</td><td>P = MC인 줄: Q = 160, P = 4</td><td>각자 80개, <b>−50</b> (고정비용만큼 손실)</td></tr>
+<tr><td>④ 거기서 바꿀 유인?</td><td>상대 80 고정, 나 60 → Q = 140, P = 6 → 2 × 60 − 50 = 70</td><td><b>Yes, 덜 생산</b> (70 &gt; −50)</td></tr>
+</table>
+<div class="box thm"><b class="lab">영어 답안 틀</b> Yes. If the other firm keeps producing 40, this firm’s profit rises from $270 to $310 when it produces 60 instead of 40. Because price is above marginal cost, it has an incentive to cheat.</div>
+
+<h3 id="s18-3"><span class="sq">■</span>보수표와 내쉬균형</h3>
+<div class="box def"><b class="lab">우월전략 (Dominant strategy)</b> 상대가 무엇을 고르든 나에게 항상 가장 좋은 선택.</div>
+<div class="box def"><b class="lab">내쉬균형 (Nash equilibrium)</b> 상대의 선택을 그대로 두었을 때 <b>모두가 이미 최선을 고른 상태</b>.</div>
+<ul>
+<li>칸 안의 숫자는 (왼쪽 사람, 위쪽 사람) 순서다.</li>
+<li>찾는 법: 상대의 선택을 하나 고정하고 내 숫자 중 큰 것에 밑줄. 밑줄이 <b>두 개</b>인 칸이 내쉬균형.</li>
+</ul>
+<div class="labbox">
+<div class="lt">🎯 내쉬균형 찾기</div>
+<p class="mini">표를 고르고 ①부터 차례로 눌러 보세요. 먼저 스스로 밑줄을 그어 보면 더 좋습니다.</p>
+<div class="lab-ui"><span class="steps" id="ngSel"><button data-g="0" class="on">죄수의 딜레마</button><button data-g="1">Jack · Jill</button><button data-g="2">한쪽만 우월전략</button><button data-g="3">균형 2개</button><button data-g="4">균형 없음</button></span></div>
+<div id="ngTbl"></div>
+<div class="lab-ui"><span class="steps" id="ngStep"><button data-s="0" class="on">표만 보기</button><button data-s="1">① 왼쪽 사람 밑줄</button><button data-s="2">② 위쪽 사람 밑줄</button><button data-s="3">③ 내쉬균형</button></span></div>
+<div class="msg" id="ngMsg"></div>
+</div>
+<ul>
+<li><b>죄수의 딜레마</b>: 둘 다 침묵하면 더 좋은데 각자 우월전략이 자백이라 (자백, 자백)으로 끝난다. 카르텔이 깨지는 이유와 같다.</li>
+<li>내쉬균형은 숫자가 아니라 <b>행동의 짝</b>으로 쓴다: (−8, −8)이 아니라 (자백, 자백).</li>
+<li>둘 다 우월전략이 있으면 그 칸은 내쉬균형이다. 거꾸로 내쉬균형이라고 우월전략이 있는 것은 아니다.</li>
+</ul>
+
+<h3 id="s18-4"><span class="sq">■</span>협력이 이어지는 경우와 반독점법</h3>
+<ul>
+<li>게임이 <b>반복되면</b> 협력이 이어질 수 있다. 한 번 배신해 2,000을 버는 것보다 1,800을 계속 버는 편이 낫기 때문이다.</li>
+<li>grim trigger: 상대가 한 번 배신하면 끝까지 협력하지 않는다. tit-for-tat: 상대가 직전에 한 대로 따라 한다.</li>
+<li><b>셔먼법(1890)</b>: 과점 기업끼리의 합의를 형사 범죄로 만들었다. 가격을 맞추자고 논의하는 것만으로도 걸릴 수 있다. <b>클레이턴법(1914)</b>: 이를 강화했고 합병을 막는 데도 쓰인다.</li>
+<li>논란이 있는 행위: 재판매가격 유지(소매가격 지정), 약탈적 가격(경쟁자를 내쫓으려고 아주 싸게 팔기), 끼워팔기. 경쟁을 해치는 것처럼 보이지만 다른 이유가 있을 수 있다.</li>
+</ul>
+</section>
+
 <section class="sec practice" id="pr1617">
-<h2>🧪 Chapter 16 – 17 연습문제 <span class="pg">풀고 나서 정답 확인 → 채점</span></h2>
+<h2>🧪 Chapter 16 – 18 연습문제 <span class="pg">풀고 나서 정답 확인 → 채점</span></h2>
 <p class="mini">교재·슬라이드와 같은 유형으로 <b>직접 만든 문제</b>입니다. <b>먼저 종이에 풀고</b> → “정답·풀이 보기” → 채점(✔/✘). ✘ 표시한 문제는 “복습 문제만 보기”로 다시 모아 볼 수 있어요. OX 문제는 O/X 를 누르면 바로 채점됩니다.</p>
 <div class="score" data-scope="pr1617"><span class="sc">0 / 0 정답</span><button class="onlyno">✘ 복습 문제만 보기</button><button class="reset">기록 초기화</button></div>
 <h3><span class="sq">▸</span>Ch.16 독점</h3>
@@ -2357,11 +2445,42 @@ TikTok·X(트위터)·Instagram 같은 소셜미디어도 공유자원처럼 볼
 <div class="prob ox" data-id="m17-o6" data-a="T"><div class="pq"><span class="pn"></span><div><b>[OX]</b> 다음 명제가 참(O)인지 거짓(X)인지 판단하시오.<div class="stmt">독점기업과 독점적 경쟁 기업은 모두 P &gt; MR 이다.</div></div></div>
 <div class="pbtns"><button class="oxb" data-v="T">⭕ O (참)</button><button class="oxb" data-v="F">❌ X (거짓)</button><button class="showans">정답·풀이 보기</button><button class="ok" hidden>✔</button><button class="no" hidden>✘</button></div>
 <div class="ans"><div class="res"></div><b>정답: O (참)</b><br>둘 다 우하향 수요곡선에 직면해 MR &lt; P. (완전경쟁기업만 MR = P)</div></div>
+<h3><span class="sq">▸</span>Ch.18 과점</h3>
+<div class="prob" data-id="m18-1"><div class="pq"><span class="pn"></span><div>두 기업만 있는 시장의 수요표다. 각 기업의 MC는 3으로 일정하고 고정비용은 60이다. 총생산은 표에 있는 값만 가능하다.<div class="tscroll"><table class="t2 num ol"><tr><th>총생산 Q</th><th>80</th><th>120</th><th>160</th><th>200</th><th>240</th></tr><tr><td>가격 P ($)</td><td>11</td><td>9</td><td>7</td><td>5</td><td>3</td></tr></table></div>(a) 카르텔을 만들어 이윤을 똑같이 나눈다면 총생산, 가격, 각 기업의 이윤은? (b) 사회적으로 효율적인 총생산과 가격은? 그때 각 기업의 이윤은?</div></div>
+<div class="pbtns"><button class="showans">정답·풀이 보기</button><button class="ok">✔ 맞음</button><button class="no">✘ 복습</button></div>
+<div class="ans">(a) 합계 이윤 = (P − 3)Q − 120: Q = 80 → 520, <b>120 → 600</b>, 160 → 520, 200 → 280, 240 → −120. 그래서 Q = 120, P = $9, 각 기업 <b>$300</b> (60개씩).<br>(b) P = MC = 3인 Q = <b>240</b>, P = $3. 각 기업 (3 − 3) × 120 − 60 = <b>−$60</b> (고정비용만큼 손실).</div></div>
+<div class="prob" data-id="m18-2"><div class="pq"><span class="pn"></span><div>두 기업, 각자 MC = 3, 고정비용 60인 시장이다.<div class="tscroll"><table class="t2 num ol"><tr><th>총생산 Q</th><th>80</th><th>120</th><th>160</th><th>200</th><th>240</th></tr><tr><td>가격 P ($)</td><td>11</td><td>9</td><td>7</td><td>5</td><td>3</td></tr></table></div> (a) 상대가 카르텔 약속량 60을 지킬 때 나는 생산량을 바꿀 유인이 있나? (b) 효율적 생산량을 반씩(120씩) 만들기로 하고 상대가 120을 지킬 때는? 숫자로 답하라.</div></div>
+<div class="pbtns"><button class="showans">정답·풀이 보기</button><button class="ok">✔ 맞음</button><button class="no">✘ 복습</button></div>
+<div class="ans">(a) <b>Yes, 더 생산.</b> 60 → 100이면 Q = 160, P = 7: (7 − 3) × 100 − 60 = <b>$340</b> &gt; $300. (b) <b>Yes, 덜 생산.</b> 120 → 80이면 Q = 200, P = 5: (5 − 3) × 80 − 60 = <b>$100</b> &gt; −$60. P = MC에서는 줄여서 가격을 올리는 쪽이 이득이다.</div></div>
+<div class="prob ox" data-id="m18-o1" data-a="F"><div class="pq"><span class="pn"></span><div><b>[OX]</b> 다음 명제가 참(O)인지 거짓(X)인지 판단하시오.<div class="stmt">과점 기업들이 카르텔을 만들기로 합의하면, 각 기업은 약속한 생산량을 지키는 것이 자기에게 가장 이득이다.</div></div></div>
+<div class="pbtns"><button class="oxb" data-v="T">⭕ O (참)</button><button class="oxb" data-v="F">❌ X (거짓)</button><button class="showans">정답·풀이 보기</button><button class="ok" hidden>✔</button><button class="no" hidden>✘</button></div>
+<div class="ans"><div class="res"></div><b>정답: X (거짓)</b><br>상대가 약속을 지킬 때 나만 더 생산하면 이윤이 늘어난다. 그래서 카르텔은 깨지기 쉽다.</div></div>
+<div class="prob ox" data-id="m18-o2" data-a="T"><div class="pq"><span class="pn"></span><div><b>[OX]</b> 다음 명제가 참(O)인지 거짓(X)인지 판단하시오.<div class="stmt">과점 시장에서 기업 수가 늘어날수록 가격은 한계비용에 가까워진다.</div></div></div>
+<div class="pbtns"><button class="oxb" data-v="T">⭕ O (참)</button><button class="oxb" data-v="F">❌ X (거짓)</button><button class="showans">정답·풀이 보기</button><button class="ok" hidden>✔</button><button class="no" hidden>✘</button></div>
+<div class="ans"><div class="res"></div><b>정답: O (참)</b><br>기업이 많아지면 완전경쟁에 가까워진다: P → MC, 총생산 → 효율적인 양.</div></div>
+<div class="prob" data-id="m18-3"><div class="pq"><span class="pn"></span><div>두 기업이 광고를 할지 정한다. 보수는 (기업 A, 기업 B). A 광고 · B 광고 (30, 25), A 광고 · B 안 함 (50, 10), A 안 함 · B 광고 (15, 45), A 안 함 · B 안 함 (40, 40). (a) 각 기업의 우월전략은? (b) 내쉬균형은? (c) 죄수의 딜레마인가?</div></div>
+<div class="pbtns"><button class="showans">정답·풀이 보기</button><button class="ok">✔ 맞음</button><button class="no">✘ 복습</button></div>
+<div class="ans">(a) A: B가 광고하면 30 &gt; 15, 안 하면 50 &gt; 40 → <b>광고</b>. B: A가 광고하면 25 &gt; 10, 안 하면 45 &gt; 40 → <b>광고</b>. (b) <b>(광고, 광고)</b>. (c) 그렇다. 둘 다 안 하면 (40, 40)으로 더 좋은데 각자 이익을 좇아 (30, 25)로 끝난다.</div></div>
+<div class="prob" data-id="m18-4"><div class="pq"><span class="pn"></span><div>보수는 (기업 A, 기업 B). A 위 · B 왼쪽 (4, 2), A 위 · B 오른쪽 (1, 1), A 아래 · B 왼쪽 (0, 0), A 아래 · B 오른쪽 (3, 5). 우월전략이 있는 기업은? 내쉬균형은 몇 개인가?</div></div>
+<div class="pbtns"><button class="showans">정답·풀이 보기</button><button class="ok">✔ 맞음</button><button class="no">✘ 복습</button></div>
+<div class="ans">A: B가 왼쪽이면 위(4 &gt; 0), 오른쪽이면 아래(3 &gt; 1). B: A가 위면 왼쪽(2 &gt; 1), 아래면 오른쪽(5 &gt; 0). 둘 다 <b>우월전략이 없다</b>. 내쉬균형은 <b>(위, 왼쪽)과 (아래, 오른쪽) 두 개</b>.</div></div>
+<div class="prob ox" data-id="m18-o3" data-a="F"><div class="pq"><span class="pn"></span><div><b>[OX]</b> 다음 명제가 참(O)인지 거짓(X)인지 판단하시오.<div class="stmt">내쉬균형은 두 기업의 이윤 합이 가장 큰 칸이다.</div></div></div>
+<div class="pbtns"><button class="oxb" data-v="T">⭕ O (참)</button><button class="oxb" data-v="F">❌ X (거짓)</button><button class="showans">정답·풀이 보기</button><button class="ok" hidden>✔</button><button class="no" hidden>✘</button></div>
+<div class="ans"><div class="res"></div><b>정답: X (거짓)</b><br>합이 가장 큰 칸은 보통 담합(협력) 칸이다. 내쉬균형은 <b>서로 바꿀 이유가 없는 칸</b>이고, 죄수의 딜레마에서는 합이 더 작다.</div></div>
+<div class="prob ox" data-id="m18-o4" data-a="T"><div class="pq"><span class="pn"></span><div><b>[OX]</b> 다음 명제가 참(O)인지 거짓(X)인지 판단하시오.<div class="stmt">두 기업 모두 우월전략이 있으면 그 두 전략의 조합은 내쉬균형이다.</div></div></div>
+<div class="pbtns"><button class="oxb" data-v="T">⭕ O (참)</button><button class="oxb" data-v="F">❌ X (거짓)</button><button class="showans">정답·풀이 보기</button><button class="ok" hidden>✔</button><button class="no" hidden>✘</button></div>
+<div class="ans"><div class="res"></div><b>정답: O (참)</b><br>우월전략은 상대가 무엇을 하든 최선이므로 서로 바꿀 이유가 없다. 거꾸로 내쉬균형이 있다고 우월전략이 있는 것은 아니다.</div></div>
+<div class="prob ox" data-id="m18-o5" data-a="T"><div class="pq"><span class="pn"></span><div><b>[OX]</b> 다음 명제가 참(O)인지 거짓(X)인지 판단하시오.<div class="stmt">같은 기업끼리 게임을 여러 번 반복하면 협력이 유지될 가능성이 커진다.</div></div></div>
+<div class="pbtns"><button class="oxb" data-v="T">⭕ O (참)</button><button class="oxb" data-v="F">❌ X (거짓)</button><button class="showans">정답·풀이 보기</button><button class="ok" hidden>✔</button><button class="no" hidden>✘</button></div>
+<div class="ans"><div class="res"></div><b>정답: O (참)</b><br>한 번 배신해 얻는 이득보다 그 뒤 협력이 깨져 잃는 이윤이 클 수 있다.</div></div>
+<div class="prob ox" data-id="m18-o6" data-a="F"><div class="pq"><span class="pn"></span><div><b>[OX]</b> 다음 명제가 참(O)인지 거짓(X)인지 판단하시오.<div class="stmt">미국 반독점법에서는 기업들이 실제로 가격을 올린 뒤에만 담합을 처벌할 수 있다.</div></div></div>
+<div class="pbtns"><button class="oxb" data-v="T">⭕ O (참)</button><button class="oxb" data-v="F">❌ X (거짓)</button><button class="showans">정답·풀이 보기</button><button class="ok" hidden>✔</button><button class="no" hidden>✘</button></div>
+<div class="ans"><div class="res"></div><b>정답: X (거짓)</b><br>셔먼법은 거래를 제한하는 합의 자체를 범죄로 본다. 가격을 맞추자는 논의만으로도 처벌될 수 있다.</div></div>
 </section>
 </section>
 <section class="chap"><h2 class="chap-h"><span class="no">★</span>총정리 <span class="mini"></span></h2>
 <section class="sec" id="concept">
-<h2>📋 개념 요약 <span class="pg">Ch.10 – 17 · 한 장으로 끝내는 핵심 개념</span></h2>
+<h2>📋 개념 요약 <span class="pg">Ch.10 – 18 · 한 장으로 끝내는 핵심 개념</span></h2>
 <p class="mini">예제·풀이는 빼고 <b>정의 · 규칙 · 비교</b>만 모았습니다. 세부 설명은 각 장 탭에서 확인하세요.</p>
 <div class="cs-grid">
 <div class="cs-card"><div class="cs-h"><span class="cs-no">10</span>외부성</div><ul>
@@ -2410,6 +2529,11 @@ TikTok·X(트위터)·Instagram 같은 소셜미디어도 공유자원처럼 볼
 <li>단기: 독점처럼 MR = MC, P는 수요곡선에서. 이윤 or 손실.</li>
 <li>장기: 진입·퇴출 ⇒ <b>D가 ATC에 접함, P = ATC (이윤 0)</b>. 그러나 <b>P &gt; MC (마크업)</b>, 생산량 &lt; 효율 규모 (초과설비).</li>
 <li>후생: 마크업 자중손실 + 제품 다양성 외부성(+) · 사업 가로채기 외부성(−). 광고: 정보 제공 vs 취향 조작, 신호, 브랜드.</li>
+</ul></div>
+<div class="cs-card"><div class="cs-h"><span class="cs-no">18</span>과점</div><ul>
+<li>소수의 기업. 총생산: 독점 &lt; 과점 &lt; 완전경쟁. 기업 수↑ → P → MC.</li>
+<li>카르텔 = 독점처럼 합계 이윤 최대인 Q. 상대가 지키면 나는 <b>더 만들 유인</b> → 깨지기 쉽다. 효율적 Q(P = MC)에서는 덜 만들 유인.</li>
+<li>내쉬균형 = 상대를 고정하면 아무도 바꿀 이유가 없는 칸. 죄수의 딜레마: 우월전략끼리 만나 둘 다 손해. 반복되면 협력 가능.</li>
 </ul></div>
 <div class="cs-tip"><b>시험에서 자주 틀리는 포인트</b><ul>
 <li>음의 외부성은 <b>시장이 너무 많이</b> 생산, 양의 외부성은 <b>너무 적게</b>. 세금은 음, 보조금은 양.</li>
@@ -2500,6 +2624,8 @@ TikTok·X(트위터)·Instagram 같은 소셜미디어도 공유자원처럼 볼
 <tr><td>17</td><td>MR = MC → Q, 가격은 수요곡선. P &gt; ATC 이윤, P &lt; ATC 손실</td><td>독점과 같은 방식</td></tr>
 <tr><td>17</td><td>장기: D가 ATC에 접함, P = ATC (π = 0), P &gt; MC, Q &lt; Q<sub>효율규모</sub></td><td>초과설비 + 마크업</td></tr>
 <tr><td>17</td><td>4기업 집중률 = 상위 4개 기업의 산출 비중</td><td>과점 판단 지표</td></tr>
+<tr><td>18</td><td>카르텔 합계 이윤 = (P − MC) × Q − 기업 수 × FC / 기업 하나 = (P − MC) × q − FC</td><td>합계 이윤 최대인 Q를 나눔</td></tr>
+<tr><td>18</td><td>카르텔 Q에서는 더 생산할 유인, P = MC인 Q에서는 덜 생산할 유인</td><td>상대 생산량을 고정하고 비교</td></tr>
 </table>
 <div class="box tip"><b class="lab">이윤 한 줄 요약</b> 어떤 시장이든 ① MR = MC 로 Q ② 가격은 해당 수요(경쟁기업은 P 고정, 그 외는 수요곡선) ③ 이윤 = (P − ATC)×Q. 시장구조는 <b>MR이 P와 같은지(수평 수요인지)</b>와 <b>장기 진입이 가능한지</b>가 갈라놓는다.</div>
 </section>
@@ -2588,7 +2714,9 @@ TikTok·X(트위터)·Instagram 같은 소셜미디어도 공유자원처럼 볼
 <div class="qa"><button>Q80. 제품 다양성 외부성과 사업 가로채기 외부성을 구분하라. (Ch.17)</button><div class="a">제품 다양성: 신규 진입으로 소비자의 선택지가 늘어나는 <b>양의 외부성</b>(소비자 이득). 사업 가로채기: 신규 기업이 기존 기업의 고객·이윤을 빼앗는 <b>음의 외부성</b>. 둘의 상대 크기에 따라 기업이 너무 많거나 적다.</div></div>
 <div class="qa"><button>Q81. 광고에 대한 찬반 논거와 ‘신호로서의 광고’는? (Ch.17)</button><div class="a">비판: 취향 조작, 가격 민감도 저하 → 경쟁 방해. 옹호: 정보 제공 → 더 나은 선택, 신규 진입 용이, 효율 향상. <b>신호</b>: 큰 광고비 자체가 품질에 대한 자신감을 알린다(내용은 중요하지 않음). 브랜드: 비판은 “차별 없는 제품”, 옹호는 “평판이 품질 유지 유인”.</div></div>
 <div class="qa"><button>Q82. 4기업 집중률이란? 어떤 산업이 90% 이상인가? (Ch.17)</button><div class="a">시장 총산출 중 <b>가장 큰 4개 기업</b>이 공급하는 비율. 슬라이드의 90% 이상 예: 항공기 제조, 담배, 승용차 렌터카, 특송(택배) 서비스.</div></div>
-<div class="qa"><button>Q83. 완전경쟁·독점적 경쟁·독점 중 ‘장기 진입이 가능한 구조’와 ‘장기 경제적 이윤이 가능한 구조’는? (Ch.15–17)</button><div class="a">장기 진입 가능: <b>완전경쟁, 독점적 경쟁</b>. 장기 경제적 이윤 가능: <b>독점</b>만 (진입장벽). 후생 극대 산출량(P = MC)을 만드는 것은 완전경쟁뿐.</div></div>
+<div class="qa"><button>Q83. 카르텔이 깨지기 쉬운 이유는? 서술형에서는 어떻게 보이나? (Ch.18)</button><div class="a">카르텔 생산량에서는 P &gt; MC라서 상대가 약속을 지키는 동안 <b>나만 더 만들면 이윤이 는다</b>. 서술형에서는 상대 생산량을 고정하고 “약속을 지킬 때 이윤”과 “더 만들 때 이윤”을 같은 식 (P − MC) × q − FC로 계산해 나란히 쓴다.</div></div>
+<div class="qa"><button>Q84. 보수표에서 내쉬균형을 찾는 순서는? 우월전략과 어떻게 다른가? (Ch.18)</button><div class="a">상대의 선택을 하나씩 고정하고 내 보수가 큰 쪽에 밑줄을 긋는다. 두 사람 밑줄이 <b>겹친 칸</b>이 내쉬균형(없거나 둘일 수도 있다). 우월전략은 상대가 무엇을 하든 항상 같은 선택에 밑줄이 그어지는 경우다.</div></div>
+<div class="qa"><button>Q85. 완전경쟁·독점적 경쟁·독점 중 ‘장기 진입이 가능한 구조’와 ‘장기 경제적 이윤이 가능한 구조’는? (Ch.15–17)</button><div class="a">장기 진입 가능: <b>완전경쟁, 독점적 경쟁</b>. 장기 경제적 이윤 가능: <b>독점</b>만 (진입장벽). 후생 극대 산출량(P = MC)을 만드는 것은 완전경쟁뿐.</div></div>
 </section>
 
 <section class="sec" id="check">
@@ -2636,6 +2764,7 @@ TikTok·X(트위터)·Instagram 같은 소셜미디어도 공유자원처럼 볼
 <li><input type="checkbox"><span><b>17</b> 시장구조 분류(기업 수·제품 차별화), 과점·집중률, 독점적 경쟁의 세 속성을 안다.</span></li>
 <li><input type="checkbox"><span><b>17</b> 독점적 경쟁 기업의 단기 이윤·손실 판단(P vs ATC)과 장기균형(D가 ATC에 접함, P = ATC, P &gt; MC)을 그림으로 설명한다.</span></li>
 <li><input type="checkbox"><span><b>17</b> 완전경쟁과의 차이(초과설비, 마크업), 두 외부성(제품 다양성·사업 가로채기), 광고·브랜드 논쟁을 설명한다.</span></li>
+<li><input type="checkbox"><span><b>18</b> 수요표에서 카르텔 Q·P·이윤과 약속을 깰 유인을 계산하고, 보수표에서 우월전략과 내쉬균형을 찾는다.</span></li>
 <li><input type="checkbox"><span><b>종합</b> 완전경쟁·독점적 경쟁·독점 비교표를 보지 않고 채울 수 있다.</span></li>
 <li><input type="checkbox"><span><b>전체</b> 연습문제의 ✘ 복습 문제를 다시 풀었다.</span></li>
 <li><input type="checkbox"><span><b>전체</b> 플래시카드에서 “모르는 카드만” 모드를 한 번 끝까지 돌렸다.</span></li>
@@ -2702,8 +2831,8 @@ $$('.qa>button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('open
 /* ---------- paged (book) mode ---------- */
 (function(){
   const pages=$$('main section.sec');
-  const short={run:"▶ 정주행",s0:"Ch.0 기초",s10:"Ch.10",s11:"Ch.11",pr1011:"Ch10–11 연습",s13:"Ch.13",pr13:"Ch13 연습",s14:"Ch.14",s15:"Ch.15",pr1415:"Ch14–15 연습",s16:"Ch.16",s17:"Ch.17",pr1617:"Ch16–17 연습",concept:"📋 개념요약",compare:"⚖️ 시장구조 비교",cheat:"📌 치트시트",quiz:"❓ 퀴즈",check:"✅ 체크리스트"};
-  const full={run:"정주행 (기초부터 순서대로)",s0:"0장 기초 다지기",s10:"10장 외부성 (Externalities)",s11:"11장 공공재와 공유자원",pr1011:"Ch.10–11 연습문제",s13:"13장 조세 제도의 설계",pr13:"Ch.13 연습문제",s14:"14장 생산 비용",s15:"15장 경쟁시장의 기업",pr1415:"Ch.14–15 연습문제",s16:"16장 독점",s17:"17장 독점적 경쟁",pr1617:"Ch.16–17 연습문제",concept:"개념 요약",compare:"시장구조 한눈에 비교",cheat:"공식 치트시트",quiz:"셀프 퀴즈",check:"시험 직전 체크리스트"};
+  const short={run:"▶ 정주행",s0:"Ch.0 기초",s10:"Ch.10",s11:"Ch.11",pr1011:"Ch10–11 연습",s13:"Ch.13",pr13:"Ch13 연습",s14:"Ch.14",s15:"Ch.15",pr1415:"Ch14–15 연습",s16:"Ch.16",s17:"Ch.17",s18:"Ch.18",pr1617:"Ch16–18 연습",concept:"📋 개념요약",compare:"⚖️ 시장구조 비교",cheat:"📌 치트시트",quiz:"❓ 퀴즈",check:"✅ 체크리스트"};
+  const full={run:"정주행 (기초부터 순서대로)",s0:"0장 기초 다지기",s10:"10장 외부성 (Externalities)",s11:"11장 공공재와 공유자원",pr1011:"Ch.10–11 연습문제",s13:"13장 조세 제도의 설계",pr13:"Ch.13 연습문제",s14:"14장 생산 비용",s15:"15장 경쟁시장의 기업",pr1415:"Ch.14–15 연습문제",s16:"16장 독점",s17:"17장 독점적 경쟁",s18:"18장 과점",pr1617:"Ch.16–18 연습문제",concept:"개념 요약",compare:"시장구조 한눈에 비교",cheat:"공식 치트시트",quiz:"셀프 퀴즈",check:"시험 직전 체크리스트"};
   let cur=0;
   const tl=$('#tabList');
   pages.forEach((p,i)=>{const b=document.createElement('button');b.textContent=short[p.id]||p.id;b.dataset.i=i;b.onclick=()=>show(i,true);tl.appendChild(b)});
@@ -3538,11 +3667,76 @@ function mcPanel(a,title,opt={}){
 })();
 
 
+/* =====================================================================
+   Ch.18 · cartel lab + Nash finder
+   ===================================================================== */
+(function(){
+  const svg=$('#olSvg');if(!svg)return;
+  const a=$('#ol1'),b=$('#ol2');
+  const pi=(q,o)=>(120-q-o)*q,br=o=>(120-o)/2,n=v=>Math.round(v).toLocaleString('en-US'),q1f=v=>Number.isInteger(v)?v:v.toFixed(1);
+  function draw(){
+    const q1=+a.value,q2=+b.value,Q=q1+q2,P=120-Q;
+    $('#ol1v').textContent=q1;$('#ol2v').textContent=q2;
+    $$('#olPre button').forEach(x=>x.classList.toggle('on',x.dataset.p===q1+','+q2));
+    const g=Gr(svg,{W:580,H:300,x:[0,130],y:[0,125],m:{l:50,r:20,t:26,b:38}});
+    g.axes('총생산 Q (갤런)','가격 P ($)');
+    if(P>0){g.R(0,0,q1,P,BLUE,{fo:.3});g.R(q1,0,Q,P,GOLD,{fo:.34});
+      g.T(q1/2,P/2,'Jack',{a:'middle',b:1,c:BLUE,cls:'halo'});g.T(q1+q2/2,P/2,'Jill',{a:'middle',b:1,c:'#8a5c00',cls:'halo'});}
+    g.L(0,120,120,0,BLUE,{w:2.4});g.T(104,16,'수요 D',{a:'start',dx:8,dy:-8,c:BLUE,b:1});
+    g.gx(Q,P,'Q = '+Q,GRAY);g.gy(P,Q,'$'+P,GRAY);g.D(Q,P,SOC);g.end();
+    const A=pi(q1,q2),B=pi(q2,q1);
+    $('#olQ').textContent=Q+' · $'+P;$('#olA').textContent='$'+n(A);$('#olB').textContent='$'+n(B);$('#olT').textContent='$'+n(A+B);
+    const b1=br(q2),b2=br(q1),s1=Math.abs(b1-q1)<.01,s2=Math.abs(b2-q2)<.01;let m,cls='msg';
+    if(s1&&s2){m='<b>내쉬균형</b>: 상대가 40일 때 둘 다 40이 최선이라 아무도 바꾸지 않는다. 합계 이윤은 카르텔(3,600)보다 작다.';cls+=' ok'}
+    else{const t=[];
+      if(!s1)t.push(`Jill이 ${q2}에 머물면 Jack은 <b>${q1f(b1)}</b>일 때 가장 이득 ($${n(A)} → $${n(pi(b1,q2))})`);
+      if(!s2)t.push(`Jack이 ${q1}에 머물면 Jill은 <b>${q1f(b2)}</b>일 때 가장 이득 ($${n(B)} → $${n(pi(b2,q1))})`);
+      m=(q1===30&&q2===30?'<b>카르텔 약속</b>: 합계 이윤은 최대지만 둘 다 깰 유인이 있다. ':'아직 균형이 아니다. ')+t.join('. ')+'.';}
+    const e=$('#olMsg');e.className=cls;e.innerHTML=m;
+  }
+  a.oninput=b.oninput=draw;
+  $$('#olPre button').forEach(x=>x.onclick=()=>{const v=x.dataset.p.split(',');a.value=v[0];b.value=v[1];draw()});
+  draw();
+})();
+(function(){
+  const box=$('#ngTbl');if(!box)return;
+  /* m[row][col] = [row player, column player] */
+  const G=[
+    {r:'Clyde',rt:'Clyde는',c:'Bonnie',ct:'Bonnie는',R:['자백','침묵'],C:['자백','침묵'],m:[[[-8,-8],[0,-20]],[[-20,0],[-1,-1]]],u:'숫자는 감옥에 있는 햇수(−)'},
+    {r:'Jack',rt:'Jack은',c:'Jill',ct:'Jill은',R:['40갤런','30갤런'],C:['40갤런','30갤런'],m:[[[1600,1600],[2000,1500]],[[1500,2000],[1800,1800]]],u:'숫자는 이윤($)'},
+    {r:'기업 A',rt:'기업 A는',c:'기업 B',ct:'기업 B는',R:['위','아래'],C:['왼쪽','오른쪽'],m:[[[6,4],[5,6]],[[3,5],[2,3]]],u:'숫자는 이윤'},
+    {r:'기업 A',rt:'기업 A는',c:'기업 B',ct:'기업 B는',R:['규격 X','규격 Y'],C:['규격 X','규격 Y'],m:[[[5,3],[1,1]],[[1,1],[3,5]]],u:'같은 규격을 써야 이득'},
+    {r:'A',rt:'A는',c:'B',ct:'B는',R:['앞면','뒷면'],C:['앞면','뒷면'],m:[[[1,-1],[-1,1]],[[-1,1],[1,-1]]],u:'같은 면이면 A, 다른 면이면 B가 이김'}];
+  let gi=0,st=0;const f=v=>(v<0?'−':'')+Math.abs(v).toLocaleString('en-US');
+  function draw(){
+    const g=G[gi],m=g.m;
+    const ra=[0,1].map(c=>m[0][c][0]>m[1][c][0]?0:1);   /* row player's best reply to each column */
+    const cb=[0,1].map(r=>m[r][0][1]>m[r][1][1]?0:1);   /* column player's best reply to each row */
+    const ne=[];for(let r=0;r<2;r++)for(let c=0;c<2;c++)if(ra[c]===r&&cb[r]===c)ne.push([r,c]);
+    const cell=(r,c)=>{const A=f(m[r][c][0]),B=f(m[r][c][1]);
+      return `<td class="${st===3&&ne.some(x=>x[0]===r&&x[1]===c)?'ne':''}"><span class="a">${st>=1&&ra[c]===r?'<u>'+A+'</u>':A}</span> , <span class="b">${st>=2&&cb[r]===c?'<u>'+B+'</u>':B}</span></td>`};
+    box.innerHTML=`<table class="ng"><tr><th><span class="a">${g.r}</span> ╲ <span class="b">${g.c}</span></th><th class="b">${g.C[0]}</th><th class="b">${g.C[1]}</th></tr>${[0,1].map(r=>`<tr><th class="a">${g.R[r]}</th>${cell(r,0)}${cell(r,1)}</tr>`).join('')}</table>`;
+    let t,cls='msg';
+    if(st===0)t=g.u+'. 앞이 '+g.r+', 뒤가 '+g.c+'.';
+    else if(st===1)t=[0,1].map(c=>`${g.c}의 선택이 ‘${g.C[c]}’일 때 ${g.rt} ‘${g.R[ra[c]]}’ (${f(m[ra[c]][c][0])} &gt; ${f(m[1-ra[c]][c][0])})`).join('. ')+'. '+(ra[0]===ra[1]?`<b>${g.r}의 우월전략 = ${g.R[ra[0]]}</b>`:`${g.r}의 우월전략은 없다`)+'.';
+    else if(st===2)t=[0,1].map(r=>`${g.r}의 선택이 ‘${g.R[r]}’일 때 ${g.ct} ‘${g.C[cb[r]]}’ (${f(m[r][cb[r]][1])} &gt; ${f(m[r][1-cb[r]][1])})`).join('. ')+'. '+(cb[0]===cb[1]?`<b>${g.c}의 우월전략 = ${g.C[cb[0]]}</b>`:`${g.c}의 우월전략은 없다`)+'.';
+    else{
+      if(!ne.length)t='밑줄이 두 개인 칸이 없다 → 이 표에는 <b>내쉬균형이 없다</b>.';
+      else{t=`내쉬균형 ${ne.length}개: <b>${ne.map(x=>`(${g.R[x[0]]}, ${g.C[x[1]]})`).join(', ')}</b>.`;cls+=' ok';
+        if(ne.length===1){const e=m[ne[0][0]][ne[0][1]];for(let r=0;r<2;r++)for(let c=0;c<2;c++)if(m[r][c][0]>e[0]&&m[r][c][1]>e[1])t+=` (${g.R[r]}, ${g.C[c]})이면 둘 다 더 좋은데도 거기로 못 간다 → 죄수의 딜레마.`}}
+    }
+    const e=$('#ngMsg');e.className=cls;e.innerHTML=t;
+  }
+  seg('ngStep',v=>{st=+v;draw()},'s');
+  seg('ngSel',v=>{gi=+v;st=0;$$('#ngStep button').forEach((x,i)=>x.classList.toggle('on',i===0));draw()},'g');
+  draw();
+})();
+
 /* ---------- 정주행: 개념 한 절 → 그 절의 연습문제 → 다음 절 ---------- */
 (function(){
   const runSec=$('#run');if(!runSec)return;
-  const CH=[['s0','0장 기초 다지기'],['s10','10장 외부성'],['s11','11장 공공재와 공유자원'],['s13','13장 조세 제도의 설계'],['s14','14장 생산 비용'],['s15','15장 경쟁시장의 기업'],['s16','16장 독점'],['s17','17장 독점적 경쟁']];
-  const MAP={"s0-1":["b0-o1","b0-2"],"s0-2":["b0-o2"],"s0-3":["b0-4"],"s0-4":["b0-o4"],"s0-5":["b0-o5","b0-7","b0-8"],"s0-6":["b0-9"],"s10-1":["e10-5","e10-o5"],"s10-3":["e10-1","e10-2","e10-o1","e10-o6"],"s10-4":["e10-3","e10-6","e10-o2","e10-o3"],"s10-5":["e10-4","e10-o4"],"s11-2":["e11-1","e11-6","e11-o1","e11-o9"],"s11-3":["e11-2","e11-5","e11-7","e11-8","e11-9","e11-10","e11-o3","e11-o5","e11-o6","e11-o7","e11-o8","e11-o10"],"s11-4":["e11-3","e11-4","e11-o2","e11-o4"],"s13-2":["t13-1","t13-2","t13-3","t13-7","t13-16","t13-o3","t13-o6"],"s13-3":["t13-10"],"s13-4":["t13-4","t13-5","t13-11","t13-14","t13-o1","t13-o2","t13-o7","t13-o8","t13-o-sub"],"s13-5":["t13-6","t13-12","t13-13","t13-15","t13-8","t13-9","t13-o4","t13-o5","t13-o9","t13-o10","t13-o11"],"s14-1":["c14-1","c14-6","c14-12","c14-o4"],"s14-2":["c14-2","c14-9","c14-o3","c14-o13"],"s14-3":["c14-3","c14-4","c14-5","c14-8","c14-10","c14-o1","c14-o2","c14-o5","c14-o7","c14-o8","c14-o9","c14-o10","c14-o11"],"s14-4":["c14-13","c14-14","c14-16","c14-o16","c14-o17","c14-o18","c14-o19"],"s14-5":["c14-7","c14-11","c14-15","c14-o6","c14-o12","c14-o14","c14-o15","c14-o20","c14-o21"],"s15-1":["c15-o11"],"s15-2":["c15-o3","c15-o13"],"s15-3":["c15-1","c15-o7","c15-o12"],"s15-4":["c15-2","c15-3","c15-6","c15-9","c15-10","c15-11","c15-o1","c15-o8","c15-o9","c15-o10"],"s15-5":["c15-4","c15-o2","c15-o4","c15-o5"],"s15-6":["c15-5","c15-7","c15-8","c15-o6"],"s16-1":["m16-o5"],"s16-2":["m16-1","m16-3","m16-4","m16-7","m16-o1","m16-o4","m16-o8"],"s16-3":["m16-o2"],"s16-4":["m16-2","m16-6","m16-o3"],"s16-5":["m16-5","m16-o6","m16-o7"],"s17-1":["m17-3","m17-5"],"s17-2":["m17-o4","m17-o6"],"s17-3":["m17-1","m17-4","m17-o1"],"s17-4":["m17-2","m17-o2","m17-o3"],"s17-5":["m17-6"],"s17-6":["m17-o5"]};
+  const CH=[['s0','0장 기초 다지기'],['s10','10장 외부성'],['s11','11장 공공재와 공유자원'],['s13','13장 조세 제도의 설계'],['s14','14장 생산 비용'],['s15','15장 경쟁시장의 기업'],['s16','16장 독점'],['s17','17장 독점적 경쟁'],['s18','18장 과점']];
+  const MAP={"s0-1":["b0-o1","b0-2"],"s0-2":["b0-o2"],"s0-3":["b0-4"],"s0-4":["b0-o4"],"s0-5":["b0-o5","b0-7","b0-8"],"s0-6":["b0-9"],"s10-1":["e10-5","e10-o5"],"s10-3":["e10-1","e10-2","e10-o1","e10-o6"],"s10-4":["e10-3","e10-6","e10-o2","e10-o3"],"s10-5":["e10-4","e10-o4"],"s11-2":["e11-1","e11-6","e11-o1","e11-o9"],"s11-3":["e11-2","e11-5","e11-7","e11-8","e11-9","e11-10","e11-o3","e11-o5","e11-o6","e11-o7","e11-o8","e11-o10"],"s11-4":["e11-3","e11-4","e11-o2","e11-o4"],"s13-2":["t13-1","t13-2","t13-3","t13-7","t13-16","t13-o3","t13-o6"],"s13-3":["t13-10"],"s13-4":["t13-4","t13-5","t13-11","t13-14","t13-o1","t13-o2","t13-o7","t13-o8","t13-o-sub"],"s13-5":["t13-6","t13-12","t13-13","t13-15","t13-8","t13-9","t13-o4","t13-o5","t13-o9","t13-o10","t13-o11"],"s14-1":["c14-1","c14-6","c14-12","c14-o4"],"s14-2":["c14-2","c14-9","c14-o3","c14-o13"],"s14-3":["c14-3","c14-4","c14-5","c14-8","c14-10","c14-o1","c14-o2","c14-o5","c14-o7","c14-o8","c14-o9","c14-o10","c14-o11"],"s14-4":["c14-13","c14-14","c14-16","c14-o16","c14-o17","c14-o18","c14-o19"],"s14-5":["c14-7","c14-11","c14-15","c14-o6","c14-o12","c14-o14","c14-o15","c14-o20","c14-o21"],"s15-1":["c15-o11"],"s15-2":["c15-o3","c15-o13"],"s15-3":["c15-1","c15-o7","c15-o12"],"s15-4":["c15-2","c15-3","c15-6","c15-9","c15-10","c15-11","c15-o1","c15-o8","c15-o9","c15-o10"],"s15-5":["c15-4","c15-o2","c15-o4","c15-o5"],"s15-6":["c15-5","c15-7","c15-8","c15-o6"],"s16-1":["m16-o5"],"s16-2":["m16-1","m16-3","m16-4","m16-7","m16-o1","m16-o4","m16-o8"],"s16-3":["m16-o2"],"s16-4":["m16-2","m16-6","m16-o3"],"s16-5":["m16-5","m16-o6","m16-o7"],"s17-1":["m17-3","m17-5"],"s17-2":["m17-o4","m17-o6"],"s17-3":["m17-1","m17-4","m17-o1"],"s17-4":["m17-2","m17-o2","m17-o3"],"s17-5":["m17-6"],"s17-6":["m17-o5"],"s18-1":["m18-1"],"s18-2":["m18-2","m18-o1","m18-o2"],"s18-3":["m18-3","m18-4","m18-o3","m18-o4"],"s18-4":["m18-o5","m18-o6"]};
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   let rs={i:0,key:'',seen:{}};try{rs=Object.assign(rs,JSON.parse(store('runmi')||'{}'))}catch(e){}
   const save=()=>store('runmi',JSON.stringify(rs));
@@ -3598,7 +3792,7 @@ function mcPanel(a,title,opt={}){
     if(end){
       const S=stats();
       $('#runEyebrow').textContent='정주행';$('#runTitle').textContent='정주행 끝!';
-      $('#runEnd').innerHTML=`<div class="run-end"><p>기초부터 Ch.17까지 개념 ${N}단계를 다 봤어요.<br>확인 문제 ${S.ans}/${S.all}개 기록 · 맞음 ${S.ok} · 복습 ${S.no}</p><div class="acts"><button type="button" data-go="quiz">❓ 셀프 퀴즈로</button><button type="button" data-go="check">✅ 체크리스트로</button><button type="button" data-again="1">처음부터 다시</button></div></div>`;
+      $('#runEnd').innerHTML=`<div class="run-end"><p>기초부터 Ch.18까지 개념 ${N}단계를 다 봤어요.<br>확인 문제 ${S.ans}/${S.all}개 기록 · 맞음 ${S.ok} · 복습 ${S.no}</p><div class="acts"><button type="button" data-go="quiz">❓ 셀프 퀴즈로</button><button type="button" data-go="check">✅ 체크리스트로</button><button type="button" data-again="1">처음부터 다시</button></div></div>`;
       save();meta();return;
     }
     const s=STEPS[i];rs.seen[s.id]=1;rs.key=s.id;save();
